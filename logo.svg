@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 130" role="img" aria-label="Lincoln Concrete Contractors">
+  <g fill="none" fill-rule="evenodd">
+    <g transform="translate(8, 5)">
+      <rect x="28" y="24" width="64" height="72" rx="3" fill="#7a7a7a"/><rect x="36" y="32" width="20" height="28" rx="2" fill="#555"/><rect x="64" y="32" width="20" height="28" rx="2" fill="#555"/><rect x="36" y="68" width="20" height="28" rx="2" fill="#555"/><rect x="64" y="68" width="20" height="28" rx="2" fill="#555"/><rect x="28" y="24" width="64" height="8" fill="#0284c7"/>
+    </g>
+    <line x1="138" y1="18" x2="138" y2="112" stroke="#0284c7" stroke-width="3" stroke-linecap="round" opacity="0.35"/>
+    <g font-family="Arial Black, Helvetica Neue, Arial, sans-serif" text-anchor="start">
+      <text x="150" y="72" font-size="34" font-weight="800" fill="#1f1f1f" letter-spacing="0.8">LINCOLN</text>
+      <text x="150" y="108" font-size="15" font-weight="700" fill="#0284c7" letter-spacing="2.8">CONCRETE CONTRACTORS</text>
+    </g>
+  </g>
+</svg>
